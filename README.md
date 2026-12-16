@@ -18,6 +18,7 @@ Find every difference before the lantern burns out!
   `Enter` guesses, `H` hint, `R` restart, `M` mute.
 - Wrong clicks cost **20 points**; hints cost **50** and ring one hidden
   difference in gold. Each find is worth **100**, plus a time bonus.
+- Keyboard-only play is fully supported, so you never need a mouse to finish a level.
 
 ## Levels
 

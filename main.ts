@@ -16,4 +16,5 @@ cpSync(join(root, 'screenshots'), join(out, 'screenshots'), { recursive: true })
 const dossier = buildDossier(root, { text_max_bytes: 1024 * 1024 });
 writeFileSync(join(out, 'dossier.json'), dossier);
 
-console.log(`Lantern Lane packaged to ${out} (dossier.json: ${dossier.length} bytes)`);
+// Final log line confirms where the game, screenshots, and dossier landed.
+console.log(`Lantern Lane packaged to ${out} — game/ + screenshots/ copied, dossier.json written (${dossier.length} bytes)`);
