@@ -1,8 +1,8 @@
 # 🔦 Lantern Lane — Spot the Difference
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--spot--the--difference--game--20261216--0400-e4572e)](https://make.fun)
-[![GitHub](https://img.shields.io/badge/GitHub-Net396%2Flantern--lane--spot-177e89)](https://github.com/Net396/lantern-lane-spot)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f2b138.svg)](LICENSE)
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Net396/lantern-lane-spot/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Net396/lantern-lane-spot/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
 
 Two harbour pictures sit side by side — and a handful of sneaky details
 don't match. A moved sun, a missing gull, a cat that vanishes at dusk…
